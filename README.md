@@ -2,6 +2,8 @@
 
 A 3D peony-rose made only of sentences that mean "I love you", in 117 languages, each in its own script. About 22,000 sentences gather out of the dark, form a bud and bloom above a black mirror. There is no flower model: every petal, leaf and the stem are text.
 
+**Live: https://sujaysrd-byte.github.io/love-words-flower/**
+
 Built with React Three Fiber, GLSL and GSAP.
 
 ## Run it
@@ -19,6 +21,12 @@ To build one self-contained HTML file (`dist-single/index.html`) that opens with
 
 ```bash
 npm run build:single
+```
+
+To publish the current code to the live site (needs push access):
+
+```bash
+npm run deploy
 ```
 
 ## Controls
